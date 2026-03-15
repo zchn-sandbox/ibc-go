@@ -1,0 +1,18 @@
+module: core
+repo: cosmos/ibc-go
+go_package: github.com/cosmos/ibc-go/v10/modules/core
+provides:
+  - IBC core protocol (connection, channel, client)
+  - ICS-02 client interface
+  - ICS-03 connection handshake
+  - ICS-04 channel and packet relay
+key_types:
+  - IBCKeeper
+  - ClientKeeper
+  - ConnectionKeeper
+  - ChannelKeeper
+depends_on:
+  - cosmos-sdk/x/auth
+  - cosmos-sdk/x/bank
+status: stable
+notes: "Core IBC — do not confuse with application-layer modules (transfer, ICA)"

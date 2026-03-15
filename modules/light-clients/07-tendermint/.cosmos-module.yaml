@@ -1,0 +1,16 @@
+module: 07-tendermint
+repo: cosmos/ibc-go
+go_package: github.com/cosmos/ibc-go/v10/modules/light-clients/07-tendermint
+provides:
+  - Tendermint/CometBFT light client for IBC
+  - Block header verification
+  - Misbehaviour detection
+key_types:
+  - ClientState
+  - ConsensusState
+  - Header
+  - Misbehaviour
+depends_on:
+  - modules/core
+  - cometbft/light
+status: stable
