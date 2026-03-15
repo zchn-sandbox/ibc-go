@@ -1,0 +1,16 @@
+module: transfer
+repo: cosmos/ibc-go
+go_package: github.com/cosmos/ibc-go/v10/modules/apps/transfer
+provides:
+  - ICS-20 fungible token transfer over IBC
+  - Cross-chain token denomination tracking (IBC denoms)
+  - Escrow and burn/mint token logic
+key_types:
+  - MsgTransfer
+  - DenomTrace
+  - Keeper
+  - IBCModule
+depends_on:
+  - modules/core
+  - cosmos-sdk/x/bank
+status: stable

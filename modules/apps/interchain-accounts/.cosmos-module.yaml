@@ -1,0 +1,16 @@
+module: interchain-accounts
+repo: cosmos/ibc-go
+go_package: github.com/cosmos/ibc-go/v10/modules/apps/interchain-accounts
+provides:
+  - ICS-27 Interchain Accounts
+  - Controller (send ICA txs to remote chain)
+  - Host (receive and execute ICA txs)
+key_types:
+  - MsgRegisterInterchainAccount
+  - MsgSendTx
+  - ControllerKeeper
+  - HostKeeper
+depends_on:
+  - modules/core
+  - cosmos-sdk/x/auth
+status: stable
