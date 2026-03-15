@@ -27,9 +27,11 @@ New features or improvements should be written in an issue using the [new featur
 
 Unless the change is a minor bug fix with minor code changes, and you want to submit a pull request, please make sure to write a Github issue for it before opening the pull request.
 
-### Architecture Decision Records (ADR)
+### Design Decisions
 
-When proposing an architecture decision for the ibc-go, please create an [ADR](./docs/architecture/README.md) so further discussions can be made. We are following this process so all involved parties are in agreement before any party begins coding the proposed implementation. Please use the [ADR template](./docs/architecture/adr.template.md) to scaffold any new ADR. If you would like to see some examples of how these are written refer to ibc-go's [ADRs](./docs/architecture/). ADRs are solidified designs that will be implemented in ibc-go (and do not have a spec). They should document the architecture that will be built. Most design feedback should be gathered before the initial draft of the ADR. ADR's can/should be written for any design decisions we make which may be changed at some point in the future.
+**Design decisions** are documented in `DESIGN.md` files co-located with the relevant code. Create or update the appropriate `DESIGN.md` in the same PR as your code change. See `docs/dev/pull-requests.md` for PR process.
+
+> Historical Architecture Decision Records (ADRs) are preserved in [`docs/archive/adr/`](./docs/archive/adr/) for reference only.
 
 ### Participating in discussions
 
